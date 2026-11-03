@@ -95,5 +95,6 @@ public class InvertBinaryTree{
         InvertBinaryTree solution=new InvertBinaryTree();
         TreeNode root=solution.invertTree(nodes[0]);
         solution.printTree(root);
+        sc.close();
     }
 }
